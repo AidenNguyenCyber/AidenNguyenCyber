@@ -29,8 +29,8 @@ Selected projects across systems administration, cloud infrastructure, and cyber
 <p align="center"><strong><a href="https://github.com/AidenNguyenCyber/AD-Group-Policy-Management">Advanced Group Policy</a></strong></p>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/AidenNguyenCyber/Terraform-AWS-Infrastructure-Deployment"><img src="https://raw.githubusercontent.com/AidenNguyenCyber/AidenNguyenCyber/main/assets/featured-aws-infrastructure.svg" width="100%" alt="AWS Infrastructure Deployment — Five independent Terraform labs"></a>
-<p align="center"><strong><a href="https://github.com/AidenNguyenCyber/Terraform-AWS-Infrastructure-Deployment">AWS Infrastructure Deployment</a></strong></p>
+<a href="https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management"><img src="https://raw.githubusercontent.com/AidenNguyenCyber/AidenNguyenCyber/main/assets/featured-endpoint-management.svg" width="100%" alt="Microsoft 365 Endpoint Management — Intune · Entra ID · Defender · Automation"></a>
+<p align="center"><strong><a href="https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management">Microsoft 365 Endpoint Management</a></strong></p>
 </td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@ Selected projects across systems administration, cloud infrastructure, and cyber
 
 ## All Projects
 
-**16 projects · 6 technical categories**
+**17 projects · 6 technical categories**
 
 **Click a category below to expand and explore its projects.**
 
@@ -98,12 +98,13 @@ Windows administrative scripting and automation.
 </details>
 
 <details>
-<summary><strong>04 · Azure & Microsoft 365</strong> — 2 projects · <strong>View projects</strong></summary>
+<summary><strong>04 · Azure & Microsoft 365</strong> — 3 projects · <strong>View projects</strong></summary>
 
-Cloud provisioning and Microsoft 365 administration.
+Cloud provisioning, Microsoft 365 administration, and endpoint management.
 
 - **[Azure VM Deployment & Disk Management](https://github.com/AidenNguyenCyber/Azure-VM-Disk-Management)** — Azure VM provisioning and managed disk administration using PowerShell.
 - **[Microsoft 365 Administration with PowerShell](https://github.com/AidenNguyenCyber/M365-PowerShell-Administration)** — Entra ID identities, Exchange Online room booking, SharePoint site provisioning, and Microsoft Teams membership.
+- **[Microsoft 365 Endpoint Management](https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management)** — Six connected Intune labs covering Entra ID enrollment, device compliance, application deployment, Defender integration, Microsoft Graph automation, delegated administration, EPM, and Remote Help. Includes verified results, troubleshooting, four PowerShell scripts, and 12 screenshots.
 
 </details>
 
