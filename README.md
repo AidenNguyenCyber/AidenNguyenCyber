@@ -14,7 +14,7 @@ I'm currently attending **Microsoft Software & Systems Academy (MSSA)**, special
 
 **In progress:** Microsoft Certified: Azure Administrator Associate (AZ-104).
 
-I keep my lab notes here: the commands I used, the problems I ran into, and the results I checked. Most of the work covers Windows Server, Azure, Microsoft 365, PowerShell, and security operations.
+My portfolio documents hands-on work in Windows Server, Azure, Microsoft 365, PowerShell, and security operations, including configurations, troubleshooting, and verified results.
 
 **Tools and platforms:** Windows Server · Active Directory · PowerShell · Azure · AWS · Terraform · Docker · Microsoft Defender · Sentinel · Tenable · KQL
 
