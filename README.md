@@ -12,15 +12,13 @@ I hold a **Bachelor of Science in Computer Science**, have **6+ years of U.S. Ai
 
 I'm currently attending **Microsoft Software & Systems Academy (MSSA)**, specializing in Server and Cloud Administration.
 
-My portfolio showcases hands-on technical labs in systems administration, cloud infrastructure, automation, and cybersecurity, with documented configurations, troubleshooting, and verified results.
+I keep my lab notes here: the commands I used, the problems I ran into, and the results I checked. Most of the work covers Windows Server, Azure, Microsoft 365, PowerShell, and security operations.
 
-**Technical lab focus:** Windows Server · Active Directory · PowerShell · Azure · AWS · Terraform · Docker · Microsoft Defender · Sentinel · Tenable · KQL
+**Tools and platforms:** Windows Server · Active Directory · PowerShell · Azure · AWS · Terraform · Docker · Microsoft Defender · Sentinel · Tenable · KQL
 
 ---
 
 ## Featured Projects
-
-Selected projects across systems administration, cloud infrastructure, and cybersecurity.
 
 <table width="100%">
 <tr>
@@ -59,9 +57,9 @@ Selected projects across systems administration, cloud infrastructure, and cyber
 
 ## All Projects
 
-**17 projects · 6 technical categories**
+**21 projects · 6 technical categories**
 
-**Click a category below to expand and explore its projects.**
+Expand a category to see the projects.
 
 <details>
 <summary><strong>01 · Cyber Range</strong> — 5 projects · <strong>View projects</strong></summary>
@@ -77,51 +75,56 @@ Vulnerability management, threat hunting, endpoint investigation, and incident r
 </details>
 
 <details>
-<summary><strong>02 · Active Directory & Windows Server</strong> — 2 projects · <strong>View projects</strong></summary>
+<summary><strong>02 · Active Directory & Windows Server</strong>: 2 projects · <strong>View projects</strong></summary>
 
 Group Policy, centralized configuration, and certificate infrastructure.
 
-- **[Advanced Group Policy Management](https://github.com/AidenNguyenCyber/AD-Group-Policy-Management)** — Office ADMX policies, Group Policy Preferences, targeted drive mapping, local administrator management, and Folder Redirection.
-- **[AD PKI Deployment](https://github.com/AidenNguyenCyber/AD-PKI-Deployment)** — Two-tier certificate authority infrastructure with an offline Root CA, enterprise subordinate CA, CDP/AIA configuration, and Group Policy root certificate distribution.
+- **[Advanced Group Policy Management](https://github.com/AidenNguyenCyber/AD-Group-Policy-Management)**: Office ADMX policies, Group Policy Preferences, targeted drive mapping, local administrator management, and Folder Redirection.
+- **[AD PKI Deployment](https://github.com/AidenNguyenCyber/AD-PKI-Deployment)**: Two-tier certificate authority infrastructure with an offline Root CA, enterprise subordinate CA, CDP/AIA configuration, and Group Policy root certificate distribution.
 
 </details>
 
 <details>
-<summary><strong>03 · PowerShell</strong> — 3 projects · <strong>View projects</strong></summary>
+<summary><strong>03 · PowerShell</strong>: 3 projects · <strong>View projects</strong></summary>
 
 Windows administrative scripting and automation.
 
-- **[Scheduled AD Security Group Maintenance](https://github.com/AidenNguyenCyber/PowerShell-AD-Group-Maintenance)** — Configured a scheduled task using a provided PowerShell script to remove disabled accounts from a security group; verified execution and membership cleanup.
-- **[Advanced Functions & Script Modules](https://github.com/AidenNguyenCyber/Az-040-Project)** — PowerShell lab work involving advanced functions, CIM, pipeline input, parameter validation, and modules.
-- **[Infrastructure & Security Automation](https://github.com/AidenNguyenCyber/Sentinel-Project)** — Built seven PowerShell scripts for Windows domain inventory, health checks, event review, security auditing, approval-controlled service recovery, SHA-256 backup verification, and HTML reporting. Documented lab results and limitations.
+- **[Scheduled AD Security Group Maintenance](https://github.com/AidenNguyenCyber/PowerShell-AD-Group-Maintenance)**: Configured a scheduled task using a provided PowerShell script to remove disabled accounts from a security group; verified execution and membership cleanup.
+- **[Advanced Functions & Script Modules](https://github.com/AidenNguyenCyber/Az-040-Project)**: PowerShell lab work involving advanced functions, CIM, pipeline input, parameter validation, and modules.
+- **[Infrastructure & Security Automation](https://github.com/AidenNguyenCyber/Sentinel-Project)**: Built seven PowerShell scripts for Windows domain inventory, health checks, event review, security auditing, approval-controlled service recovery, SHA-256 backup verification, and HTML reporting. The lab notes include the results and troubleshooting.
 
 </details>
 
 <details>
-<summary><strong>04 · Azure & Microsoft 365</strong> — 3 projects · <strong>View projects</strong></summary>
+<summary><strong>04 · Azure & Microsoft 365</strong>: 7 projects · <strong>View projects</strong></summary>
 
 Cloud provisioning, Microsoft 365 administration, and endpoint management.
 
-- **[Azure VM Deployment & Disk Management](https://github.com/AidenNguyenCyber/Azure-VM-Disk-Management)** — Azure VM provisioning and managed disk administration using PowerShell.
-- **[Microsoft 365 Administration with PowerShell](https://github.com/AidenNguyenCyber/M365-PowerShell-Administration)** — Entra ID identities, Exchange Online room booking, SharePoint site provisioning, and Microsoft Teams membership.
-- **[Microsoft 365 Endpoint Management](https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management)** — Six connected Intune labs covering Entra ID enrollment, device compliance, application deployment, Defender integration, Microsoft Graph automation, delegated administration, EPM, and Remote Help. Includes verified results, troubleshooting, four PowerShell scripts, and 12 screenshots.
+- **[Azure VM Deployment & Disk Management](https://github.com/AidenNguyenCyber/Azure-VM-Disk-Management)**: Azure VM provisioning and managed disk administration using PowerShell.
+- **[Microsoft 365 Administration with PowerShell](https://github.com/AidenNguyenCyber/M365-PowerShell-Administration)**: Entra ID identities, Exchange Online room booking, SharePoint site provisioning, and Microsoft Teams membership.
+- **[Microsoft 365 Endpoint Management](https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management)**: Six connected Intune labs covering Entra ID enrollment, device compliance, application deployment, Defender integration, Microsoft Graph automation, delegated administration, EPM, and Remote Help. The notes include troubleshooting, four PowerShell scripts, and 12 screenshots.
+
+- **[Azure Networking & Troubleshooting](https://github.com/AidenNguyenCyber/Azure-Networking-Troubleshooting)**: VNet and DNS configuration, peering, traffic management, and hub-and-spoke routing through a Windows NVA. Includes a forwarding fault and the checks used to find it.
+- **[Azure Storage Security](https://github.com/AidenNguyenCyber/Azure-Storage-Security)**: Blob access tests, selected-network rules, SAS troubleshooting, and a lifecycle rule for moving older blobs to cool storage.
+- **[Azure App Service Operations](https://github.com/AidenNguyenCyber/Azure-App-Service-Operations)**: Deployed a PHP sample through staging, swapped it into production, configured automatic scaling, and observed a 50-user load test.
+- **[Azure Backup and Site Recovery](https://github.com/AidenNguyenCyber/Azure-Backup-and-Site-Recovery)**: Backup foundations and an IIS recovery from East US to West US 2, with a data marker, application checks, job logs, and cleanup instructions.
 
 </details>
 
 <details>
-<summary><strong>05 · Docker</strong> — 1 combined project, 5 labs · <strong>View projects</strong></summary>
+<summary><strong>05 · Docker</strong>: 1 combined project, 5 labs · <strong>View projects</strong></summary>
 
-- **[Docker Container Administration](https://github.com/AidenNguyenCyber/Docker-Container-Administration)** — Five separate Linux/Docker labs covering installation, Nginx deployment, container removal, file integrity validation, and troubleshooting.
+- **[Docker Container Administration](https://github.com/AidenNguyenCyber/Docker-Container-Administration)**: Five separate Linux/Docker labs covering installation, Nginx deployment, container removal, file integrity validation, and troubleshooting.
 
 </details>
 
 <details>
-<summary><strong>06 · Terraform / AWS</strong> — 3 projects, 14 labs · <strong>View projects</strong></summary>
+<summary><strong>06 · Terraform / AWS</strong>: 3 projects, 14 labs · <strong>View projects</strong></summary>
 
-Independent Infrastructure as Code exercises grouped by technical area, not one integrated AWS deployment.
+These are separate Terraform exercises. Each lab covers a specific AWS service or administration task.
 
-- **[AWS Infrastructure Deployment](https://github.com/AidenNguyenCyber/Terraform-AWS-Infrastructure-Deployment)** — Labs 2, 4, 7, 9, 35: VPC, security groups, EC2, EBS, and Terraform variables.
-- **[AWS Security & IAM](https://github.com/AidenNguyenCyber/Terraform-AWS-Security-IAM)** — Labs 13, 14, 16, 24, 27: S3 public-access protection, IAM identities and policies, policy attachments, and Secrets Manager.
-- **[Terraform Automation & Monitoring](https://github.com/AidenNguyenCyber/Terraform-AWS-Automation-Monitoring)** — Labs 11, 21, 25, 28: CloudWatch monitoring and logging, EC2 resizing, and S3 versioning.
+- **[AWS Infrastructure Deployment](https://github.com/AidenNguyenCyber/Terraform-AWS-Infrastructure-Deployment)**: Labs 2, 4, 7, 9, 35: VPC, security groups, EC2, EBS, and Terraform variables.
+- **[AWS Security & IAM](https://github.com/AidenNguyenCyber/Terraform-AWS-Security-IAM)**: Labs 13, 14, 16, 24, 27: S3 public-access protection, IAM identities and policies, policy attachments, and Secrets Manager.
+- **[Terraform Automation & Monitoring](https://github.com/AidenNguyenCyber/Terraform-AWS-Automation-Monitoring)**: Labs 11, 21, 25, 28: CloudWatch monitoring and logging, EC2 resizing, and S3 versioning.
 
 </details>
