@@ -12,6 +12,8 @@ I hold a **Bachelor of Science in Computer Science**, have **6+ years of U.S. Ai
 
 I'm currently attending **Microsoft Software & Systems Academy (MSSA)**, specializing in Server and Cloud Administration.
 
+**In progress:** Microsoft Certified: Azure Administrator Associate (AZ-104).
+
 I keep my lab notes here: the commands I used, the problems I ran into, and the results I checked. Most of the work covers Windows Server, Azure, Microsoft 365, PowerShell, and security operations.
 
 **Tools and platforms:** Windows Server · Active Directory · PowerShell · Azure · AWS · Terraform · Docker · Microsoft Defender · Sentinel · Tenable · KQL
@@ -70,7 +72,7 @@ Azure infrastructure, identity and access, Microsoft 365 administration, and end
 - **[Azure Backup and Site Recovery](https://github.com/AidenNguyenCyber/Azure-Backup-and-Site-Recovery)**: Backup foundations and an IIS recovery from East US to West US 2, with a data marker, application checks, job logs, and cleanup instructions.
 - **[Microsoft 365 Endpoint Management](https://github.com/AidenNguyenCyber/Microsoft-365-Endpoint-Management)**: Six connected Intune labs covering Entra ID enrollment, device compliance, application deployment, Defender integration, Microsoft Graph automation, delegated administration, EPM, and Remote Help. The notes include troubleshooting, four PowerShell scripts, and 12 screenshots.
 - **[Azure Networking & Troubleshooting](https://github.com/AidenNguyenCyber/Azure-Networking-Troubleshooting)**: VNet and DNS configuration, peering, traffic management, and hub-and-spoke routing through a Windows NVA. Includes a forwarding fault and the checks used to find it.
-- **[Azure Storage Security](https://github.com/AidenNguyenCyber/Azure-Storage-Security)**: Blob access tests, selected-network rules, SAS troubleshooting, and a lifecycle rule for moving older blobs to cool storage.
+- **[Azure Storage Security](https://github.com/AidenNguyenCyber/Azure-Storage-Security)**: Blob access tests, network access restrictions, SAS troubleshooting, and a lifecycle rule for moving older blobs to cool storage.
 - **[Azure App Service Operations](https://github.com/AidenNguyenCyber/Azure-App-Service-Operations)**: Deployed a PHP sample through staging, swapped it into production, configured automatic scaling, and observed a 50-user load test.
 - **[Azure VM Deployment & Disk Management](https://github.com/AidenNguyenCyber/Azure-VM-Disk-Management)**: Azure VM provisioning and managed disk administration using PowerShell.
 - **[Microsoft 365 Administration with PowerShell](https://github.com/AidenNguyenCyber/M365-PowerShell-Administration)**: Entra ID identities, Exchange Online room booking, SharePoint site provisioning, and Microsoft Teams membership.
@@ -94,7 +96,7 @@ Windows administrative scripting and automation.
 
 - **[Scheduled AD Security Group Maintenance](https://github.com/AidenNguyenCyber/PowerShell-AD-Group-Maintenance)**: Configured a scheduled task using a provided PowerShell script to remove disabled accounts from a security group; verified execution and membership cleanup.
 - **[Advanced Functions & Script Modules](https://github.com/AidenNguyenCyber/Az-040-Project)**: PowerShell lab work involving advanced functions, CIM, pipeline input, parameter validation, and modules.
-- **[Infrastructure & Security Automation](https://github.com/AidenNguyenCyber/Sentinel-Project)**: Built seven PowerShell scripts for Windows domain inventory, health checks, event review, security auditing, approval-controlled service recovery, SHA-256 backup verification, and HTML reporting. The lab notes include the results and troubleshooting.
+- **[Infrastructure & Security Automation](https://github.com/AidenNguyenCyber/Sentinel-Project)**: Built seven PowerShell scripts for Windows domain inventory, health checks, event review, security auditing, service recovery with an approval prompt, SHA-256 backup verification, and HTML reporting. The lab notes include the results and troubleshooting.
 
 </details>
 
@@ -104,7 +106,7 @@ Windows administrative scripting and automation.
 These are separate Terraform exercises. Each lab covers a specific AWS service or administration task.
 
 - **[AWS Infrastructure Deployment](https://github.com/AidenNguyenCyber/Terraform-AWS-Infrastructure-Deployment)**: Labs 2, 4, 7, 9, 35: VPC, security groups, EC2, EBS, and Terraform variables.
-- **[AWS Security & IAM](https://github.com/AidenNguyenCyber/Terraform-AWS-Security-IAM)**: Labs 13, 14, 16, 24, 27: S3 public-access protection, IAM identities and policies, policy attachments, and Secrets Manager.
+- **[AWS Security & IAM](https://github.com/AidenNguyenCyber/Terraform-AWS-Security-IAM)**: Labs 13, 14, 16, 24, 27: S3 Block Public Access, IAM identities and policies, policy attachments, and Secrets Manager.
 - **[Terraform Automation & Monitoring](https://github.com/AidenNguyenCyber/Terraform-AWS-Automation-Monitoring)**: Labs 11, 21, 25, 28: CloudWatch monitoring and logging, EC2 resizing, and S3 versioning.
 
 </details>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
 <title id="title">Long Nguyen — Systems Administration, Cloud Infrastructure, Cybersecurity</title>
-<desc id="desc">Navy profile banner with Long Nguyen's professional focus, MSSA program and CompTIA certifications.</desc>
+<desc id="desc">Long Nguyen's professional focus, MSSA program, CompTIA certifications, and AZ-104 preparation in progress.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0%" stop-color="#0D2034"/>
@@ -23,5 +23,5 @@
 <text x="64" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#D9E8F1">Systems Administration  |  Cloud Infrastructure  |  Automation</text>
 <path d="M64 219H720" stroke="#7995A9" opacity=".4"/>
 <text x="64" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#F3F7F9">Microsoft Software &amp; Systems Academy (MSSA)</text>
-<text x="64" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#66D6CC">Security+   ·   CySA+   ·   PenTest+</text>
+<text x="64" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#66D6CC">Security+   ·   CySA+   ·   PenTest+   ·   AZ-104 (In Progress)</text>
 </svg>
